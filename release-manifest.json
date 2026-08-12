@@ -1,0 +1,177 @@
+{
+  "format": 1,
+  "n8nVersion": "2.33.7",
+  "n8nCommit": "e21f9f128224321cdc85f4239c1a10be3e5532e0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 100,
+      "sha256": "c6e6e598bc0eea00bfc0886d746dcef7cbec0a938203cbeafcc13fbca26646b9"
+    },
+    {
+      "path": ".github/workflows/public-package-check.yml",
+      "bytes": 455,
+      "sha256": "2e7e4f59369eaaf2098c71154beca295e896f6a7ed4e274ca41f3d6003436757"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 218,
+      "sha256": "7b35a020bed4ea4cea9ac23c2deb4dc001f68b57599155ae876a707e94bf9d5e"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 4445,
+      "sha256": "d2f621f59aa4c10eab79b6333e59d9d3d5b53307dcfd16dbd75e40e679e84965"
+    },
+    {
+      "path": "NOTICE-MODIFIED.md",
+      "bytes": 1071,
+      "sha256": "2fa5ea1573f2e42a51ea36cb624a1d6a7486c56b7e2b24b6e07421ff4e667566"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2787,
+      "sha256": "af3e91d56682ce6103986ce549916cc8f33b9463035f7f3f905c32dd205004c7"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 714,
+      "sha256": "c37afdcf668a7398c3f24180d472cde02068510c2b5374b8da5a0ae80cabada8"
+    },
+    {
+      "path": "docs/BUILDING.md",
+      "bytes": 1695,
+      "sha256": "3af2b62f725a6352b56e79f4b9725c3ffb5e415e38d2893869126addc4032a12"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "bytes": 678,
+      "sha256": "78d05a130f26dda76c1270e6b10c331ac6806867b47a041b7b7c3aa6b7cbd358"
+    },
+    {
+      "path": "docs/PUBLISHING.md",
+      "bytes": 1408,
+      "sha256": "ecb877c9f94539e06b9825455d27bf5b54a986dc03a64ebff660a5d151716d34"
+    },
+    {
+      "path": "patches/n8n-2.33.7-zh-cn-registration.patch",
+      "bytes": 3224,
+      "sha256": "80e6e2afe43abb163090a0982709654fa19eb50fa7cd1c3bdc34f7b6c27dc80e"
+    },
+    {
+      "path": "runtime-scripts/README.md",
+      "bytes": 993,
+      "sha256": "1d9acb3091d3322c7c680bfb67f197bbc574ab135517c34011c8f652c7120f3a"
+    },
+    {
+      "path": "runtime-scripts/backup.ps1",
+      "bytes": 1024,
+      "sha256": "e65e02d14145585b0a55491642afbe786ccde617d33950a907e2bc8c0bdbc938"
+    },
+    {
+      "path": "runtime-scripts/inject-zh-cn-dist.mjs",
+      "bytes": 8707,
+      "sha256": "7c86485c9f0cbd4135db3064f4ded09f80b7c655c02633e9d709781ad83cd4dc"
+    },
+    {
+      "path": "runtime-scripts/redirect-editor-ui.cjs",
+      "bytes": 542,
+      "sha256": "4a253062289ee94e9ee8aba8e19c67a67b77710958ea504aed58e6ade2a85b6a"
+    },
+    {
+      "path": "runtime-scripts/restore.ps1",
+      "bytes": 2417,
+      "sha256": "b798ddd6814e3a27add4c63ee094524802155f33d238e865440fd432ab7e0aab"
+    },
+    {
+      "path": "runtime-scripts/start.ps1",
+      "bytes": 3788,
+      "sha256": "8bf1d57e2efb70fda49654afee7c534f0023f299beb4b1c1e2b71137e831b472"
+    },
+    {
+      "path": "runtime-scripts/status.ps1",
+      "bytes": 626,
+      "sha256": "0194272512377194bbd8c0c090148dfaf7dec354241ea39a72e61e42bc17cebf"
+    },
+    {
+      "path": "runtime-scripts/stop.ps1",
+      "bytes": 1128,
+      "sha256": "cbcd0c81bc408c8f288e95546d626bacdc0d675ed16da32e7b5a002f0319051c"
+    },
+    {
+      "path": "runtime-scripts/verify-runtime.mjs",
+      "bytes": 3375,
+      "sha256": "def477e1ff6f10b3e77b4eb1955222a72f86a619c2350212b4e1771c918d043e"
+    },
+    {
+      "path": "scripts/check-public-package.ps1",
+      "bytes": 2747,
+      "sha256": "98ee02768c1cb10691ede38529577f1ffbaa41bb8af46afec666ca915a212d42"
+    },
+    {
+      "path": "scripts/generate-manifest.mjs",
+      "bytes": 1566,
+      "sha256": "2289547cd7b20f90d17148d96da6cfb75dd46ef9a437b78cd1b93b2439049b59"
+    },
+    {
+      "path": "scripts/install-toolkit.mjs",
+      "bytes": 3112,
+      "sha256": "c1a353b58350d2556ac2a2488bf6148d34955ea2f0a7116fce9388b1e3ffb727"
+    },
+    {
+      "path": "toolkit/design-system/zh-CN.ts",
+      "bytes": 11287,
+      "sha256": "3693a88e489421487ab2ebd7a490afbb791e54a59880278a93e8f0ce34ee09da"
+    },
+    {
+      "path": "toolkit/i18n/localization/README.md",
+      "bytes": 632,
+      "sha256": "4f5de86b7dcf9b18c74357c4f88da5dbc6dce9ebc2cecf70d654a073e014b1e5"
+    },
+    {
+      "path": "toolkit/i18n/localization/design-system.zh-CN.json",
+      "bytes": 10709,
+      "sha256": "ced26a534c4fb0ad28a6b3eba2988e71db95e130b969cfdf93b7eda3af8d54b1"
+    },
+    {
+      "path": "toolkit/i18n/localization/glossary.zh-CN.json",
+      "bytes": 6647,
+      "sha256": "6d8fbae59169d9868c2f5790def8c9f6143e60d15cef5d894d4fa9ba8e8b8ed4"
+    },
+    {
+      "path": "toolkit/i18n/scripts/apply-zh-cn-source.mjs",
+      "bytes": 1568,
+      "sha256": "c41d305bf1cd9f54c19c849c8b9b93a7c59192c1e97f2615c63376e5a968e1e2"
+    },
+    {
+      "path": "toolkit/i18n/scripts/generate-design-system-zh-cn.mjs",
+      "bytes": 1545,
+      "sha256": "c9b68207238d9aaf019db9ff72a316a04a131c14c7aa9a87df79d1813d79c5ac"
+    },
+    {
+      "path": "toolkit/i18n/scripts/initialize-zh-cn-from-english.mjs",
+      "bytes": 657,
+      "sha256": "d1ef82819aeaad33eea1f44880dd1df241000131922eab861356a98699a59ded"
+    },
+    {
+      "path": "toolkit/i18n/scripts/patch-design-system-menu-new.mjs",
+      "bytes": 1667,
+      "sha256": "b811f9a152e316eb15f28e82d64a79e10b52e1d6aafa45262556be5ad9b342aa"
+    },
+    {
+      "path": "toolkit/i18n/scripts/sync-zh-cn.mjs",
+      "bytes": 1384,
+      "sha256": "53f050dc0734142ba6b54032f5093f470e77be5db009352d7e2e4cf3ba268f7a"
+    },
+    {
+      "path": "toolkit/i18n/scripts/validate-design-system-zh-cn.mjs",
+      "bytes": 1712,
+      "sha256": "6dfa5de529c07825872cce36b84a48e6d598006662b01f7e70731d21bdf798ed"
+    },
+    {
+      "path": "toolkit/i18n/scripts/validate-zh-cn.mjs",
+      "bytes": 6101,
+      "sha256": "7002c167956fb751599daba86c00855c46440a273cd0663210b11fcfce557337"
+    }
+  ]
+}

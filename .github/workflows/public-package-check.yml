@@ -1,0 +1,19 @@
+name: Public package checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  safety:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check for runtime data, secrets and Enterprise assets
+        shell: pwsh
+        run: ./scripts/check-public-package.ps1
+      - name: Verify release manifest
+        run: node ./scripts/generate-manifest.mjs --check

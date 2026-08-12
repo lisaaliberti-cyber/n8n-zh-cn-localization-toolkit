@@ -1,0 +1,75 @@
+diff --git a/packages/frontend/@n8n/design-system/src/components/N8nMenuItem/MenuItem.vue b/packages/frontend/@n8n/design-system/src/components/N8nMenuItem/MenuItem.vue
+index 028bdc29..f5f2a018 100644
+--- a/packages/frontend/@n8n/design-system/src/components/N8nMenuItem/MenuItem.vue
++++ b/packages/frontend/@n8n/design-system/src/components/N8nMenuItem/MenuItem.vue
+@@ -3,6 +3,7 @@ import { computed } from 'vue';
+ 
+ import type { IMenuItem } from '@n8n/design-system/types';
+ 
++import { useI18n } from '../../composables/useI18n';
+ import N8nActionPill from '../N8nActionPill/ActionPill.vue';
+ import N8nIcon from '../N8nIcon';
+ import type { IconName } from '../N8nIcon/icons';
+@@ -12,6 +13,8 @@ import N8nText from '../N8nText';
+ import N8nTooltip from '../N8nTooltip';
+ import PreviewTag from '../PreviewTag/PreviewTag.vue';
+ 
++const { t } = useI18n();
++
+ const props = defineProps<{
+ 	item: IMenuItem;
+ 	active?: boolean;
+@@ -138,7 +141,7 @@ const tooltipPlacement = computed(() => {
+ 					<N8nTag
+ 						v-if="!compact && item.new"
+ 						:clickable="false"
+-						text="New"
++						:text="t('nodeCreatorNode.new')"
+ 						:class="$style.newTag"
+ 					/>
+ 					<N8nActionPill v-if="!compact && item.creditsTag" size="small" :text="item.creditsTag" />
+diff --git a/packages/frontend/@n8n/i18n/package.json b/packages/frontend/@n8n/i18n/package.json
+index 480a1752..40d50cb0 100644
+--- a/packages/frontend/@n8n/i18n/package.json
++++ b/packages/frontend/@n8n/i18n/package.json
+@@ -33,7 +33,9 @@
+     "lint": "eslint src --quiet",
+     "lint:fix": "eslint src --fix",
+     "format": "biome format --write . && prettier --write . --ignore-path ../../../../.prettierignore",
+-    "format:check": "biome ci . && prettier --check . --ignore-path ../../../../.prettierignore"
++    "format:check": "biome ci . && prettier --check . --ignore-path ../../../../.prettierignore",
++    "i18n:sync:zh-CN": "node ./scripts/sync-zh-cn.mjs",
++    "i18n:validate:zh-CN": "node ./scripts/validate-zh-cn.mjs"
+   },
+   "dependencies": {
+     "n8n-workflow": "workspace:*",
+diff --git a/packages/frontend/@n8n/i18n/src/index.ts b/packages/frontend/@n8n/i18n/src/index.ts
+index df1db3e9..7fe70e96 100644
+--- a/packages/frontend/@n8n/i18n/src/index.ts
++++ b/packages/frontend/@n8n/i18n/src/index.ts
+@@ -4,6 +4,7 @@ import { ref } from 'vue';
+ import { createI18n } from 'vue-i18n';
+ 
+ import englishBaseText from './locales/en.json';
++import simplifiedChineseBaseText from './locales/zh-CN.json';
+ import type { BaseTextKey, LocaleMessages, INodeTranslationHeaders } from './types';
+ import {
+ 	deriveMiddleKey,
+@@ -18,7 +19,7 @@ export const i18nInstance = createI18n({
+ 	legacy: false,
+ 	locale: 'en',
+ 	fallbackLocale: 'en',
+-	messages: { en: englishBaseText },
++	messages: { en: englishBaseText, 'zh-CN': simplifiedChineseBaseText },
+ 	warnHtmlMessage: false,
+ });
+ 
+@@ -405,7 +406,7 @@ export class I18nClass {
+ const loadedLanguages: string[] = [];
+ 
+ export function setLanguage(locale: string) {
+-	i18nInstance.global.locale.value = locale as 'en';
++	i18nInstance.global.locale.value = locale as 'en' | 'zh-CN';
+ 	document.querySelector('html')!.setAttribute('lang', locale);
+ 
+ 	// Invalidate cached baseText results on locale change
